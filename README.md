@@ -6,7 +6,6 @@ Contributions:
 - Kyle Xander Co (--------) - Phase 1. Preliminary Analysis of the UCI-HAR 2012 Dataset
 - Ben Zahrul (--------) 🤷🏻‍♀️
 
-===================================================================================================
 Human Activity Recognition Using Smartphones Dataset
 Version 1.0
 ===================================================================================================
